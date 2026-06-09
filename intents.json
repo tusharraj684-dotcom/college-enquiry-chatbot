@@ -1,0 +1,59 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hello! Welcome to JECRC College Enquiry Chatbot. How can I help you?"]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["course", "courses", "branch", "branches", "departments", "available courses"],
+      "responses": ["JECRC offers B.Tech programs in CSE, ECE, AIDS, CS-AI, EE, ME, and Civil Engineering."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["admission", "how to apply", "application process", "admission process"],
+      "responses": ["Admission is based on eligibility criteria and counselling process. You can contact the admission office for exact details."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees", "fee", "fee structure", "tuition fee"],
+      "responses": ["Fee details may change every year. Please contact the college admission office for the latest fee structure."]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["eligibility", "eligible", "criteria", "qualification"],
+      "responses": ["For B.Tech, students should have completed 10+2 with Physics and Mathematics as compulsory subjects."]
+    },
+    {
+      "tag": "placement",
+      "patterns": ["placement", "placements", "company", "companies", "job", "package"],
+      "responses": ["JECRC provides placement assistance, training, and campus recruitment opportunities for students."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["hostel", "hostel facility", "rooms", "accommodation"],
+      "responses": ["Hostel facilities are available. Please contact the college office for room availability and charges."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["scholarship", "scholarships", "financial aid"],
+      "responses": ["Scholarship information depends on eligibility and government/college policies. Please contact the admission office for details."]
+    },
+    {
+      "tag": "location",
+      "patterns": ["location", "address", "where is college", "college address"],
+      "responses": ["JECRC is located in Jaipur, Rajasthan."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["contact", "phone", "email", "helpdesk", "admission office"],
+      "responses": ["For admission assistance, please contact the JECRC admission office."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "ok", "okay"],
+      "responses": ["You're welcome! Feel free to ask more college-related questions."]
+    }
+  ]
+}
